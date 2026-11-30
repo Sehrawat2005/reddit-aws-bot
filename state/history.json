@@ -11,6 +11,12 @@
       "topic": "Amazon CloudWatch Omni now supports Microsoft Azure platform logs, metrics and traces",
       "title": "Unified multi‑cloud monitoring for a fintech startup using CloudWatch Omni",
       "approved_at": "2026-11-24T06:54:37.060948+00:00"
+    },
+    {
+      "draft_id": "e14b8bb99a4d",
+      "topic": "AWS Glue now offers AWS Graviton-based workers, delivering up to 34% lower costs",
+      "title": "How a fintech startup slashed ETL costs with Graviton workers in AWS Glue",
+      "approved_at": "2026-11-30T07:34:29.864829+00:00"
     }
   ],
   "rejected": [
