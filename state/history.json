@@ -25,6 +25,12 @@
       "topic": "Credits",
       "title": "Leveraging AWS Credits to Cut Costs for a SaaS Startup",
       "rejected_at": "2026-11-24T06:56:35.378061+00:00"
+    },
+    {
+      "draft_id": "33d069284002",
+      "topic": "AWS WAF introduces simplified pricing",
+      "title": "Taming WAF spend for an e‑commerce retailer with AWS WAF simplified pricing",
+      "rejected_at": "2026-11-30T06:08:29.438714+00:00"
     }
   ]
 }
