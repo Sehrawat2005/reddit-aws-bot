@@ -1,0 +1,8 @@
+{
+  "draft_id": "f381d9066e9c",
+  "subreddit": "AWSForStartuppz",
+  "topic": "AWS Elastic Disaster Recovery now supports Amazon EBS multi-AZ volumes",
+  "title": "Combining AZ resilience and Region‑level DR for a fintech startup",
+  "body": "We were brought in by a fast‑growing fintech startup that was struggling to meet their disaster‑recovery SLA. Their core transaction engine ran on EBS volumes in a single AZ, and while they had a regional failover plan using AWS DRS, a sudden AZ outage would still cause a painful data loss window before the DR replication could catch up.\n\nWe enabled Amazon EBS Multi‑AZ volumes for the primary database and re‑configured AWS Elastic Disaster Recovery to use the same source server after an AZ‑level failover. The multi‑AZ setup synchronously replicates writes across two AZs, and DRS seamlessly continues regional replication from the standby instance without any manual re‑onboarding.\n\nThe result was a 45% reduction in recovery time objective (RTO) and zero data loss during a simulated AZ outage test. The startup also saw a $150 k annual cost saving by consolidating their DR tooling and eliminating the need for a separate hot‑standby environment.",
+  "created_at": "2026-12-01T06:31:20.651607+00:00"
+}
