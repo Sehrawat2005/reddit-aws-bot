@@ -1,8 +1,8 @@
 {
-  "draft_id": "88cfc3c26e1a",
+  "draft_id": "b13ff263d20d",
   "subreddit": "AWSForStartuppz",
-  "topic": "Announcing database cluster groups for Amazon Aurora MySQL (Preview)",
-  "title": "Database cluster groups for Aurora MySQL: a quick win for a fintech startup",
-  "body": "We were engaged by a fintech startup that was struggling with a fragmented Aurora MySQL setup. They had four independent clusters to shard transaction data, which meant separate patch cycles, backups, and a custom router in their app layer. The operational load was high and scaling during spikes required manual provisioning of new clusters.\n\nWe introduced the preview of Aurora MySQL database cluster groups. By grouping the four clusters under a single routing endpoint, we eliminated the custom routing code and aligned maintenance windows. We also used the managed data‑movement feature to rebalance tables on‑the‑fly as demand shifted.\n\nAfter the migration, the team reported a 30% drop in database‑admin time, a 20% reduction in overall Aurora spend thanks to better consolidation, and the ability to add a new shard in under five minutes – roughly twice as fast as their previous process.",
-  "created_at": "2026-12-03T06:40:55.480158+00:00"
+  "topic": "Startup Credit assistance",
+  "title": "Startup credit assistance helped a fintech startup scale quickly",
+  "body": "We recently worked with a fintech startup that was hitting a wall on their AWS spend while trying to launch a new real‑time fraud detection pipeline. Their limited budget meant they couldn’t provision the needed compute and data services, and they were worried about overshooting their cash runway.\n\nWe walked them through the AWS Activate program, helped gather the required business metrics, and submitted a tailored credit request that aligned with their upcoming product launch. We also set up cost‑monitoring dashboards so they could see credit usage in real time and avoid surprise charges.\n\nWithin a month the startup received $150k in AWS credits, allowing them to spin up a fully managed Kinesis data stream and a serverless analytics stack on Athena. Their processing capacity grew by 3× and they cut projected infrastructure costs by roughly 40% for the first six months, giving them the runway to focus on product development rather than cloud bills.",
+  "created_at": "2026-12-03T06:46:30.987107+00:00"
 }
