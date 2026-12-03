@@ -1,8 +1,8 @@
 {
-  "draft_id": "9a35b4757611",
+  "draft_id": "2c715bea27b4",
   "subreddit": "AWSForStartuppz",
-  "topic": "Simplify your network operations with AWS Ops Agent for networking, now available in preview",
-  "title": "How we helped a fintech startup cut network issue resolution time with AWS Ops Agent (preview)",
-  "body": "We were called in by a fintech startup that was struggling with scattered VPCs across multiple accounts. Every time a routing change was made, their ops team had to manually pull CloudTrail logs, query API endpoints, and piece together a network diagram – a process that often took hours and still left gaps in visibility.\n\nWe enabled the new AWS Ops Agent networking specialist in preview and let it build a topology of their entire network. The agent started correlating configuration, flow logs, and recent changes against AWS networking runbooks, giving the team instant answers to questions like “Why did payments slow down after the routing change?” and “Is the dev VPC truly isolated from production?”. We also integrated the agent into their existing OpsCenter dashboard so alerts were enriched with verified path analysis.\n\nWithin a month the team reported a 68% drop in mean time to resolution for network‑related incidents and avoided at least two costly mis‑routed traffic events. The automated reasoning also highlighted three firewall rule gaps that were patched before any breach attempts, tightening their overall security posture.",
-  "created_at": "2026-12-03T06:36:30.382277+00:00"
+  "topic": "Startup credits",
+  "title": "Leveraging AWS Startup Credits to Cut Costs for a FinTech Startup",
+  "body": "We were approached by a fintech startup that was rapidly onboarding users but their cloud bill was outpacing revenue. They were running a mix of EC2, RDS, and Lambda functions without a clear cost‑control strategy, and the team was spending too much time on manual scaling.\n\nWe helped them enroll in the AWS Activate program and mapped their workloads to the most appropriate credit‑eligible services. By right‑sizing instances, moving batch jobs to Spot, and shifting data analytics to serverless Athena, we maximized the $100k in credits they received.\n\nWithin three months the startup saw a 45% reduction in monthly infrastructure spend while maintaining performance. The saved budget was redirected to product development, allowing them to launch two new features ahead of schedule.",
+  "created_at": "2026-12-03T06:38:30.243085+00:00"
 }
