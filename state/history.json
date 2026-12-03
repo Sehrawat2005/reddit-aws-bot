@@ -37,6 +37,12 @@
       "topic": "AWS WAF introduces simplified pricing",
       "title": "Taming WAF spend for an e‑commerce retailer with AWS WAF simplified pricing",
       "rejected_at": "2026-11-30T06:08:29.438714+00:00"
+    },
+    {
+      "draft_id": "f381d9066e9c",
+      "topic": "AWS Elastic Disaster Recovery now supports Amazon EBS multi-AZ volumes",
+      "title": "Combining AZ resilience and Region‑level DR for a fintech startup",
+      "rejected_at": "2026-12-03T06:36:28.364035+00:00"
     }
   ]
 }

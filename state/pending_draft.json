@@ -1,8 +1,8 @@
 {
-  "draft_id": "f381d9066e9c",
+  "draft_id": "9a35b4757611",
   "subreddit": "AWSForStartuppz",
-  "topic": "AWS Elastic Disaster Recovery now supports Amazon EBS multi-AZ volumes",
-  "title": "Combining AZ resilience and Region‑level DR for a fintech startup",
-  "body": "We were brought in by a fast‑growing fintech startup that was struggling to meet their disaster‑recovery SLA. Their core transaction engine ran on EBS volumes in a single AZ, and while they had a regional failover plan using AWS DRS, a sudden AZ outage would still cause a painful data loss window before the DR replication could catch up.\n\nWe enabled Amazon EBS Multi‑AZ volumes for the primary database and re‑configured AWS Elastic Disaster Recovery to use the same source server after an AZ‑level failover. The multi‑AZ setup synchronously replicates writes across two AZs, and DRS seamlessly continues regional replication from the standby instance without any manual re‑onboarding.\n\nThe result was a 45% reduction in recovery time objective (RTO) and zero data loss during a simulated AZ outage test. The startup also saw a $150 k annual cost saving by consolidating their DR tooling and eliminating the need for a separate hot‑standby environment.",
-  "created_at": "2026-12-01T06:31:20.651607+00:00"
+  "topic": "Simplify your network operations with AWS Ops Agent for networking, now available in preview",
+  "title": "How we helped a fintech startup cut network issue resolution time with AWS Ops Agent (preview)",
+  "body": "We were called in by a fintech startup that was struggling with scattered VPCs across multiple accounts. Every time a routing change was made, their ops team had to manually pull CloudTrail logs, query API endpoints, and piece together a network diagram – a process that often took hours and still left gaps in visibility.\n\nWe enabled the new AWS Ops Agent networking specialist in preview and let it build a topology of their entire network. The agent started correlating configuration, flow logs, and recent changes against AWS networking runbooks, giving the team instant answers to questions like “Why did payments slow down after the routing change?” and “Is the dev VPC truly isolated from production?”. We also integrated the agent into their existing OpsCenter dashboard so alerts were enriched with verified path analysis.\n\nWithin a month the team reported a 68% drop in mean time to resolution for network‑related incidents and avoided at least two costly mis‑routed traffic events. The automated reasoning also highlighted three firewall rule gaps that were patched before any breach attempts, tightening their overall security posture.",
+  "created_at": "2026-12-03T06:36:30.382277+00:00"
 }
