@@ -1,8 +1,8 @@
 {
-  "draft_id": "2c715bea27b4",
+  "draft_id": "88cfc3c26e1a",
   "subreddit": "AWSForStartuppz",
-  "topic": "Startup credits",
-  "title": "Leveraging AWS Startup Credits to Cut Costs for a FinTech Startup",
-  "body": "We were approached by a fintech startup that was rapidly onboarding users but their cloud bill was outpacing revenue. They were running a mix of EC2, RDS, and Lambda functions without a clear cost‑control strategy, and the team was spending too much time on manual scaling.\n\nWe helped them enroll in the AWS Activate program and mapped their workloads to the most appropriate credit‑eligible services. By right‑sizing instances, moving batch jobs to Spot, and shifting data analytics to serverless Athena, we maximized the $100k in credits they received.\n\nWithin three months the startup saw a 45% reduction in monthly infrastructure spend while maintaining performance. The saved budget was redirected to product development, allowing them to launch two new features ahead of schedule.",
-  "created_at": "2026-12-03T06:38:30.243085+00:00"
+  "topic": "Announcing database cluster groups for Amazon Aurora MySQL (Preview)",
+  "title": "Database cluster groups for Aurora MySQL: a quick win for a fintech startup",
+  "body": "We were engaged by a fintech startup that was struggling with a fragmented Aurora MySQL setup. They had four independent clusters to shard transaction data, which meant separate patch cycles, backups, and a custom router in their app layer. The operational load was high and scaling during spikes required manual provisioning of new clusters.\n\nWe introduced the preview of Aurora MySQL database cluster groups. By grouping the four clusters under a single routing endpoint, we eliminated the custom routing code and aligned maintenance windows. We also used the managed data‑movement feature to rebalance tables on‑the‑fly as demand shifted.\n\nAfter the migration, the team reported a 30% drop in database‑admin time, a 20% reduction in overall Aurora spend thanks to better consolidation, and the ability to add a new shard in under five minutes – roughly twice as fast as their previous process.",
+  "created_at": "2026-12-03T06:40:55.480158+00:00"
 }

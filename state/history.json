@@ -43,6 +43,12 @@
       "topic": "AWS Elastic Disaster Recovery now supports Amazon EBS multi-AZ volumes",
       "title": "Combining AZ resilience and Region‑level DR for a fintech startup",
       "rejected_at": "2026-12-03T06:36:28.364035+00:00"
+    },
+    {
+      "draft_id": "2c715bea27b4",
+      "topic": "Startup credits",
+      "title": "Leveraging AWS Startup Credits to Cut Costs for a FinTech Startup",
+      "rejected_at": "2026-12-03T06:40:52.550448+00:00"
     }
   ]
 }
