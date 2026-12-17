@@ -1,8 +1,8 @@
 {
-  "draft_id": "bf8c69368820",
+  "draft_id": "e724e6b4c454",
   "subreddit": "AWSForStartuppz",
-  "topic": "Amazon EC2 M8a instances now available in the Europe (Stockholm) Region",
-  "title": "Boosting a fintech startup’s latency‑sensitive workloads with new EC2 M8a instances in Stockholm",
-  "body": "We were approached by a fintech startup that was hitting latency limits on their real‑time risk‑engine, which ran on M7a instances in the Europe (Stockholm) region. The CPUs couldn’t keep up with the bursty transaction spikes, and the team was paying a premium for Spot capacity to stay within budget.\n\nWe migrated the engine to the freshly‑released M8a instances, right‑sizing the fleet with the new 2‑vCPU and 8‑GB option for the front‑end and a 8‑vCPU, 32‑GB instance for the core calculations. The 5th‑gen AMD EPYC CPUs gave us up to 30 % higher compute performance and 19 % better price‑performance, while the 45 % higher memory bandwidth eliminated the previous bottleneck.\n\nAfter the switch, the latency of critical API calls dropped from an average of 120 ms to 78 ms – a 35 % improvement – and the monthly compute bill fell by roughly 22 % thanks to the better price‑performance and reduced Spot over‑provisioning. The startup can now handle peak loads comfortably without a hardware upgrade plan for the next 12 months.",
-  "created_at": "2026-12-17T07:20:52.696424+00:00"
+  "topic": "Migration and full setup with cost optimisation",
+  "title": "From Monolith to Serverless: Cutting Costs 40% for an e‑commerce retailer",
+  "body": "We were approached by an e‑commerce retailer struggling with a legacy on‑prem monolith that couldn’t keep up with traffic spikes and was driving up operational costs. Their team spent weeks on manual scaling and still faced frequent latency spikes during sales events.\n\nWe migrated the entire workload to AWS, rebuilding the core services on ECS Fargate and moving the database to Aurora Serverless. Using CloudFormation for IaC, we automated the full environment setup and applied Savings Plans and right‑sizing recommendations across compute and storage. We also introduced Lambda‑based data pipelines to replace batch jobs, trimming idle resources.\n\nThe result was a 40% reduction in monthly spend, a 2× faster deployment cycle, and a 30% improvement in request latency during peak traffic. The retailer now scales automatically and can focus on new features instead of infrastructure headaches.",
+  "created_at": "2026-12-17T07:22:27.560499+00:00"
 }
